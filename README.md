@@ -9,3 +9,7 @@
 # Задача №3
 
 <img width="1552" height="127" alt="image" src="https://github.com/user-attachments/assets/2b6ab82b-965f-4c5d-8899-d3a6ef37e16c" />
+
+# Задача #4
+
+<img width="1557" height="87" alt="image" src="https://github.com/user-attachments/assets/bbd90315-1d0a-4dfb-89b2-95fb671b5149" />
