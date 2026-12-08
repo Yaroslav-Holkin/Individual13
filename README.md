@@ -13,3 +13,7 @@
 # Задача #4
 
 <img width="1557" height="87" alt="image" src="https://github.com/user-attachments/assets/bbd90315-1d0a-4dfb-89b2-95fb671b5149" />
+
+# Задача №5
+
+<img width="1587" height="122" alt="Снимок экрана 2026-12-08 193958" src="https://github.com/user-attachments/assets/a6ef74ba-cd88-4c31-8c4a-825bc164b633" />
