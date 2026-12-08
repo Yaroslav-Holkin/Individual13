@@ -5,3 +5,7 @@
 # Задача №2
 
 <img width="887" height="137" alt="image" src="https://github.com/user-attachments/assets/5e55bf40-8438-4656-872b-74b129613590" />
+
+# Задача №3
+
+<img width="1552" height="127" alt="image" src="https://github.com/user-attachments/assets/2b6ab82b-965f-4c5d-8899-d3a6ef37e16c" />
